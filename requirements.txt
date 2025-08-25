@@ -1,0 +1,5 @@
+python-decouple
+pyjwt
+djangorestframework-simplejwt
+django
+djangorestframework
