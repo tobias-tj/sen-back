@@ -23,4 +23,4 @@ RUN python manage.py collectstatic --noinput
 EXPOSE 8019
 
 # Ejecutar Gunicorn
-CMD ["gunicorn", "sen_back.wsgi:application", "--bind", "0.0.0.0:8019", "--workers", "3"]
+CMD ["gunicorn", "sen_api.wsgi:application", "--bind", "0.0.0.0:8019", "--workers", "3"]
