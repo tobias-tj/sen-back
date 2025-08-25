@@ -3,3 +3,4 @@ pyjwt
 djangorestframework-simplejwt
 django
 djangorestframework
+gunicorn
